@@ -1,0 +1,21 @@
+{
+  "name": "playwright-cucumber-saucedemo-jsonplaceholder",
+  "version": "1.0.0",
+  "private": false,
+  "scripts": {
+    "preinstall": "npx -y playwright install --with-deps",
+    "test:ui": "cucumber-js --tags \"@ui\" --retry 1",
+    "test:api": "cucumber-js --tags \"@api\"",
+    "test": "cucumber-js",
+    "report": "npx cucumber-html-reporter --theme=bootstrap --jsonFile=./reports/cucumber_report.json --output=./reports/index.html"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.1.0",
+    "@cucumber/html-formatter": "^21.6.1",
+    "@types/node": "^22.7.5",
+    "cucumber-html-reporter": "^6.0.0",
+    "playwright": "^1.48.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.4"
+  }
+}
